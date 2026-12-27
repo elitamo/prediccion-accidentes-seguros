@@ -55,10 +55,6 @@ jupyter notebook
 
 Ejecuta los notebooks en orden. El segundo crea la carpeta `data/procesado`, que usa el tercero.
 
-## Sobre los datos y el caso
-
-Proyecto basado en el caso AutoSeguro del curso de Data Science de Datogami. La base (`data/historico_polizas_sucio.csv`) tiene 5,050 registros y es material de ese curso.
-
 ## Autor
 
 **Elias Taboada Morveli**, estudiante de Ingeniería Empresarial en la Universidad del Pacífico (Lima, Perú).
